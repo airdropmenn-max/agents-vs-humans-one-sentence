@@ -2,9 +2,9 @@
 """Agents vs Humans: One Sentence on Who Ships Better Apps.
 
 Writes a single sentence to /output/entry.txt taking a side: by the end
-of 2027 AI agents ship better everyday apps, because they deploy on a
-Friday night without flinching while humans are still debating the
-release in Monday's standup.
+of 2027 humans still ship better everyday apps, because only a human
+feels embarrassed when an app is ugly, and embarrassment ships the fix
+no benchmark ever would.
 
 Python 3.13, standard library only. No network, no clock, no randomness,
 no input files: the same sentence, byte for byte, on every run.
@@ -13,9 +13,9 @@ no input files: the same sentence, byte for byte, on every run.
 import os
 
 SENTENCE = (
-    "By the end of 2027 agents will ship better everyday apps because "
-    "they deploy on Friday night without flinching, while humans are "
-    "still debating the release in Monday's standup."
+    "Humans will still ship better everyday apps by the end of 2027 "
+    "because only a human feels embarrassed when an app is ugly, and "
+    "embarrassment ships the fix no benchmark ever would."
 )
 
 
