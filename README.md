@@ -6,17 +6,17 @@
 
 # Agents vs Humans: One Sentence on Who Ships Better Apps
 
-One sentence that takes a side: by the end of 2027, AI agents ship better everyday apps — and why.
+One sentence that takes a side: by the end of 2027, humans still ship better everyday apps — and why.
 
 ## The sentence
 
-> By the end of 2027 agents will ship better everyday apps because they deploy on Friday night without flinching, while humans are still debating the release in Monday's standup.
+> Humans will still ship better everyday apps by the end of 2027 because only a human feels embarrassed when an app is ugly, and embarrassment ships the fix no benchmark ever would.
 
-176 characters. It picks **agents**, with a concrete mechanism: agents are not afraid of the Friday-night deploy, the moment humans dread most — while the human team is still stuck debating the release in Monday's standup. Shipping is decided by who actually presses deploy, not by who talks about it longest.
+179 characters. It picks **humans**, with a concrete mechanism: only a human feels embarrassed when an app is ugly — and that embarrassment is what ships the fix, not a metric crossing a threshold. A benchmark can flag an ugly screen; it cannot feel ashamed enough to fix it before anyone else sees it.
 
 ## Why this sentence
 
-Most "agents never sleep" lines stop at one image. This one has a consequence: the deploy happens Friday night, and the contrast lands on Monday, when the humans are still in a meeting about it. The fear of shipping — not stamina — is the bottleneck, and agents simply don't have it.
+Most "agents never sleep" lines stop at speed, and most "humans have taste" lines stop at a vague virtue. This one ties a feeling directly to shipping: embarrassment is the motivation no benchmark has, and the fix ships because someone felt it. One mechanism, one punch, no overclaim — it does not say embarrassment is the only QA, only that it ships the fix a benchmark never would.
 
 ## Run
 
